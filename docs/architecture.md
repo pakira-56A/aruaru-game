@@ -15,7 +15,7 @@
 ## 技術スタック
 | カテゴリ | 技術 |
 |---|---|
-| バックエンド | Rails 8.1.4.1 / Ruby 3.4.12 |
+| バックエンド | Rails 8.1.4.1 / Ruby 3.4.13 |
 | DB | PostgreSQL |
 | フロント | esbuild(jsbundling) + Stimulus + Turbo、TailwindCSS + DaisyUI(cssbundling) |
 | 認証 | Devise + OmniAuth（Google OAuth2） |
