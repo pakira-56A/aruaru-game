@@ -1,7 +1,7 @@
 # [あるある神経衰弱：界隈探求ゲーム](https://aruaru-games.com/)
 - 補足：このサービスを詳しく解説した Qiita記事も公開しています！
   - [【個人開発】**様々な界隈のあるあるを神経衰弱で遊び、Xで交流するサービス**を作りました！](https://qiita.com/pakira-56A/items/8fde551e0e14520d6f3c)  
-    <a href="https://qiita.com/pakira-56A/items/8fde551e0e14520d6f3c"><img src="docs/readme-images/01_qiita.png" alt="Qiita記事のカバー画像" width="650"/></a>  
+    <a href="https://qiita.com/pakira-56A/items/8fde551e0e14520d6f3c"><img src="docs/readme-images/01_qiita.png" alt="Qiita記事のカバー画像" width="433"/></a>  
 
 以下に詳しく機能ごとの動画を貼ってますが
 ## [こちらのリンクは`当サービスの全体の操作の流れ`を撮影したもの](https://drive.google.com/file/d/1ANewasmQ9Rs_Pi6g4G_ywwmX-Y41VhOE/preview)です
@@ -17,7 +17,7 @@
 『`界隈のあるある`を、神経衰弱で遊ぶ』とはどういうことか、イメージしづらいかと思います。  
 以下が、『投稿された`コナンくん映画`という界隈のあるあるを、神経衰弱で遊ぶ』様子です！🃏
 
-|<img src="docs/readme-images/03_play_conan.gif" alt="コナンくん映画のあるあるを神経衰弱で遊ぶ様子" width="500"/>|
+|<img src="docs/readme-images/03_play_conan.gif" alt="コナンくん映画のあるあるを神経衰弱で遊ぶ様子" width="333"/>|
 |--|
 
 ____
@@ -47,7 +47,7 @@ ______
 - プレイした界隈をハッシュタグとして活用する  
   - 例：`ONE PIECE`という界隈名で投稿・Xシェアされた場合は、Xのポストに`#ONEPIECE`を含ませる
 - 動的OGPを採用（興味を持ってもらうため、神経衰弱のカードにモザイクをかけてます）  
-  |<img src="docs/readme-images/04_ogp.png" alt="動的OGPの画像" width="530"/>|
+  |<img src="docs/readme-images/04_ogp.png" alt="動的OGPの画像" width="353"/>|
   |--|
 
 # ■ サービスの差別化ポイント
@@ -66,15 +66,15 @@ ______
   `シンプル` `POPに` `文字の少ない説明で明確に` `アイコンの配置で導線を明確に`
 - ログイン状態によって必要なボタンを表示するなどし、**操作の導線を明確にした**
   - ログイン済みなら`投稿しよう！ボタン`を、未ログインなら`ログインして投稿しよう！ボタン`を表示して誘導  
-    |<img src="docs/readme-images/05_clear.png" alt="クリア画面（未ログインとログイン済み）" width="480"/>|
+    |<img src="docs/readme-images/05_clear.png" alt="クリア画面（未ログインとログイン済み）" width="320"/>|
     |--|
 
 - ワクワクしてもらいたいので、リンクのホバー時の変化を大きくしました  
-  |<img src="docs/readme-images/06_hover.gif" alt="リンクのホバー時の変化" width="500"/>|
+  |<img src="docs/readme-images/06_hover.gif" alt="リンクのホバー時の変化" width="333"/>|
   |--|
 
 - ユーザー情報や投稿などの**詳細画面**など、煩わしい画面遷移を設けませんでした  
-  |<img src="docs/readme-images/07_no_detail.gif" alt="詳細画面なしで一覧から遊ぶ様子" width="500"/>|
+  |<img src="docs/readme-images/07_no_detail.gif" alt="詳細画面なしで一覧から遊ぶ様子" width="333"/>|
   |--|
 
 - その他にも、まだまだ`楽しめる演出`や`無駄を省いたこと`や`AI🤖で界隈あるあるを生成できる機能`など  
@@ -87,7 +87,7 @@ ______
 
 - ニッチな内容も投稿して欲しいので、`界隈名`と`あるある`はそれぞれ40文字まで
 - カードがペアになると、**ペア同士で文字の色が変化します**  
-  |<img src="docs/readme-images/08_pair_color.gif" alt="ペアになったカードの文字色が変わる様子" width="300"/>|
+  |<img src="docs/readme-images/08_pair_color.gif" alt="ペアになったカードの文字色が変わる様子" width="200"/>|
   |--|
 
 # ■ セキュリティ面
@@ -135,7 +135,7 @@ ______
     404ページに遷移すると、当サービスの存在するURLにブラウザバックする手間が発生します。  
     なので、投稿一覧に遷移しメッセージで処理し、**引き続き 投稿で遊んでもらうため**です。  
     （以下は現在存在しないID:1000が含まれる`https://ドメイン/games/1000/start`というURLで検証した動画です）  
-    |<img src="docs/readme-images/10_not_found.gif" alt="存在しないURLを開いたときのメッセージ" width="600"/>|
+    |<img src="docs/readme-images/10_not_found.gif" alt="存在しないURLを開いたときのメッセージ" width="400"/>|
     |--|
 
 
