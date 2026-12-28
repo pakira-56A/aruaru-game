@@ -6,7 +6,6 @@
   - [【個人開発】**様々な界隈のあるあるを神経衰弱で遊び、Xで交流するサービス**を作りました！](https://qiita.com/pakira-56A/items/8fde551e0e14520d6f3c)  
     <a href="https://qiita.com/pakira-56A/items/8fde551e0e14520d6f3c"><img src="docs/readme-images/01_qiita.png" alt="Qiita記事のカバー画像" width="433"/></a>  
 
-以下に詳しく機能ごとの動画を貼ってますが
 ## 🎥当サービスの全体の操作の流れ
 
 https://github.com/user-attachments/assets/1aa81f38-5e05-4093-9323-ae27463ee606
