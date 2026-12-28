@@ -1,12 +1,11 @@
 # [あるある神経衰弱：界隈探求ゲーム](https://aruaru-games.com/)
 - 補足：このサービスを詳しく解説した Qiita記事も公開しています！
   - [【個人開発】**様々な界隈のあるあるを神経衰弱で遊び、Xで交流するサービス**を作りました！](https://qiita.com/pakira-56A/items/8fde551e0e14520d6f3c)  
-    <img src="https://i.gyazo.com/f974550f90299f41f0773b6c31fc3db3.png" alt="Image from Gyazo" width="650"/>  
+    <img src="docs/readme-images/01_qiita.png" alt="Qiita記事のカバー画像" width="650"/>  
 
 以下に詳しく機能ごとの動画を貼ってますが
 ## [こちらのリンクは`当サービスの全体の操作の流れ`を撮影したもの](https://drive.google.com/file/d/1ANewasmQ9Rs_Pi6g4G_ywwmX-Y41VhOE/preview)です
 - 遊んでいただいた皆様の感想はこちら → [#あるある神経衰弱](https://x.com/search?q=%23あるある神経衰弱&src=recent_search_click&f=live)  
-  <img src="https://i.gyazo.com/5bd973d301675701dce8180b5685a712.gif" alt="Image from Gyazo" width="500"/>
 
 # ■ サービス概要
 - ユーザーが投稿した`界隈あるある`５つを印字したカードで、神経衰弱として遊べる
@@ -18,7 +17,7 @@
 『`界隈のあるある`を、神経衰弱で遊ぶ』とはどういうことか、イメージしづらいかと思います。  
 以下が、『投稿された`コナンくん映画`という界隈のあるあるを、神経衰弱で遊ぶ』様子です！🃏
 
-<img src="https://i.gyazo.com/892f21e7ada508929638e838cc00d8f4.gif" alt="Image from Gyazo" width="500"/>
+<img src="docs/readme-images/03_play_conan.gif" alt="コナンくん映画のあるあるを神経衰弱で遊ぶ様子" width="500"/>
 
 ____
 
@@ -47,7 +46,7 @@ ______
 - プレイした界隈をハッシュタグとして活用する  
   - 例：`ONE PIECE`という界隈名で投稿・Xシェアされた場合は、Xのポストに`#ONEPIECE`を含ませる
 - 動的OGPを採用（興味を持ってもらうため、神経衰弱のカードにモザイクをかけてます）  
-  <img src="https://i.gyazo.com/7eb7cdeb519754bc16deca5592d445dd.png" alt="Image from Gyazo" width="530"/>
+  <img src="docs/readme-images/04_ogp.png" alt="動的OGPの画像" width="530"/>
 
 # ■ サービスの差別化ポイント
 `あるある`を使ったゲームは沢山ありますが、`誰もが共感できる無難なテーマ(界隈)`が決まってるものが多いです（小学生あるある・恋愛あるあるなど）  
@@ -65,13 +64,13 @@ ______
   `シンプル` `POPに` `文字の少ない説明で明確に` `アイコンの配置で導線を明確に`
 - ログイン状態によって必要なボタンを表示するなどし、**操作の導線を明確にした**
   - ログイン済みなら`投稿しよう！ボタン`を、未ログインなら`ログインして投稿しよう！ボタン`を表示して誘導
-    <img src="https://i.gyazo.com/73be1e99f22a78fb4418dd82a2ed2011.png" alt="Image from Gyazo" width="480"/>
+    <img src="docs/readme-images/05_clear.png" alt="クリア画面（未ログインとログイン済み）" width="480"/>
     
 - ワクワクしてもらいたいので、リンクのホバー時の変化を大きくしました
-  <img src="https://i.gyazo.com/3f98f36d4874f175b24e12748de4bcd3.gif" alt="Image from Gyazo" width="500"/>
+  <img src="docs/readme-images/06_hover.gif" alt="リンクのホバー時の変化" width="500"/>
 
 - ユーザー情報や投稿などの**詳細画面**など、煩わしい画面遷移を設けませんでした
-  <img src="https://i.gyazo.com/a2816043cf67113651be80bd05a282d4.gif" alt="Image from Gyazo" width="500"/>
+  <img src="docs/readme-images/07_no_detail.gif" alt="詳細画面なしで一覧から遊ぶ様子" width="500"/>
 
 - その他にも、まだまだ`楽しめる演出`や`無駄を省いたこと`や`AI🤖で界隈あるあるを生成できる機能`など  
   推しポイントはまだまだあるのですが、READMEには書ききれないので 以下のQiita記事で解説しています！
@@ -83,8 +82,8 @@ ______
 
 - ニッチな内容も投稿して欲しいので、`界隈名`と`あるある`はそれぞれ40文字まで
 - カードがペアになると、**ペア同士で文字の色が変化します**  
-  <img src="https://i.gyazo.com/6f10e83bd5f3856612f8094b19b31560.gif" alt="Image from Gyazo" width="400"/>
-  <img src="https://i.gyazo.com/6dceded7d313a601af37eb3b6deffbf2.png" alt="Image from Gyazo" width="270"/>
+  <img src="docs/readme-images/08_pair_color.gif" alt="ペアになったカードの文字色が変わる様子" width="400"/>
+  <img src="docs/readme-images/09_pair_color.png" alt="ペアごとに文字色が分かれた盤面" width="270"/>
 
 # ■ セキュリティ面
 - **Cookieを使ったセッション機能**🍪  
@@ -131,35 +130,35 @@ ______
     404ページに遷移すると、当サービスの存在するURLにブラウザバックする手間が発生します。  
     なので、投稿一覧に遷移しメッセージで処理し、**引き続き 投稿で遊んでもらうため**です。  
     （以下は現在存在しないID:1000が含まれる`https://ドメイン/games/1000/start`というURLで検証した動画です）  
-    <img src="https://i.gyazo.com/5fd44b49ee1a3542fa5480815eb90f3c.gif" alt="Image from Gyazo" width="1000"/>
+    <img src="docs/readme-images/10_not_found.gif" alt="存在しないURLを開いたときのメッセージ" width="1000"/>
 
 
 # ■ 使用方法
 ### メイン機能
 |`界隈あるある`を、投稿（ログイン必須） | `界隈あるある`を、AIで生成 |
 |:-----------:|:------------:|
-| <img src="https://i.gyazo.com/29a22c4fa690fe35bea623e6ba9db7b3.gif" alt="Image from Gyazo" width="250"/> | <img src="https://i.gyazo.com/5883f9998ac62037dd9fbe2a70bcfdbb.gif" alt="Image from Gyazo" width="250"/> |
+| <img src="docs/readme-images/11_post.gif" alt="界隈あるあるを投稿する様子" width="250"/> | <img src="docs/readme-images/12_ai.gif" alt="AIで界隈あるあるを生成して遊ぶ様子" width="250"/> |
 |　ユーザーは好きな界隈のあるあるを投稿できます（文字数カウンター付き） | AIに界隈名を送信すると、あるあるが生成され神経衰弱で遊べます　|
 
 | `界隈あるある`を、神経衰弱で遊ぶ | ゲームクリア後、交流や投稿を誘導 |
 |:-----------:|:------------:|
-| <img src="https://i.gyazo.com/a941cbc143757cbeb471ae2d742ca34c.gif" alt="Image from Gyazo" width="250"/> | <img src="https://i.gyazo.com/73be1e99f22a78fb4418dd82a2ed2011.png" alt="Image from Gyazo" width="480"/> |
+| <img src="docs/readme-images/13_play.gif" alt="神経衰弱で遊ぶ様子" width="250"/> | <img src="docs/readme-images/05_clear.png" alt="クリア画面（未ログインとログイン済み）" width="480"/> |
 |　ペアを作りながら`あるある`を知ることができます | Xに遷移し`感想`をポスト・閲覧できることを提示（ユーザーのログイン状態によって誘導が変化）|
 
 |`界隈あるある`をXシェア（動的OGP） | Xで`界隈あるある`の感想を閲覧できる |
 |:-----------:|:------------:|
-| <img src="https://i.gyazo.com/d50a738f9f45d75a10f98067a450517b.gif" alt="Image from Gyazo" width="250"/> |<img src="https://i.gyazo.com/cf356fd03fef4a530501cc2d670d11ac.gif" alt="Image from Gyazo" width="250"/>|
+| <img src="docs/readme-images/14_x_share.gif" alt="クリア画面からXでシェアする様子" width="250"/> | [#あるある神経衰弱 のポストをXで見る](https://x.com/hashtag/%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B%E7%A5%9E%E7%B5%8C%E8%A1%B0%E5%BC%B1?src=hashtag_click&f=live) |
 |　界隈名がX上でハッシュタグ化し、動的OGPが表示されます | 他ユーザーがシェアした感想をXで閲覧・交流ができる |
 
 ### サブ機能
 | 投稿された`界隈`を、タグで絞り込み | 検索 |検索（ヒットしない場合）|
 |:-----------:|:------------:|:------------:|
-| <img src="https://i.gyazo.com/c631388adb5ed9066e82a318b439e55c.gif" alt="Image from Gyazo" width="250"/> |<img src="https://i.gyazo.com/611e1f54f8062f1d65a1549c2c6981e8.gif" alt="Image from Gyazo" width="250"/>|<img src="https://i.gyazo.com/3337c830b4cda69e58d015c49adbd65d.gif" alt="Image from Gyazo" width="250"/>|
+| <img src="docs/readme-images/16_tag.gif" alt="タグで絞り込む様子" width="250"/> |<img src="docs/readme-images/17_search.gif" alt="界隈名を検索する様子" width="250"/>|<img src="docs/readme-images/18_search_none.gif" alt="検索がヒットせず新規投稿へ進む様子" width="250"/>|
 | 投稿されたタグから、近い界隈を検索できます | 界隈名を直接検索できます（オートコンプリート付き）|検索結果がヒットしない場合は新規投稿を促します |
 
 | 自作したあるある一覧・設定（ログイン必須） | お気に入り機能（ログイン必須） |
 |:-:|:-:|
-| <img src="https://i.gyazo.com/d540bd47616785b1fc7deac3adf99c58.gif" alt="Image from Gyazo" width="250"/> | <img src="https://i.gyazo.com/7a1f29b6c12a27ae30a56b57a7c6dafc.gif" alt="Image from Gyazo" width="250"/> |
+| <img src="docs/readme-images/19_my_posts.gif" alt="自作したあるある一覧" width="250"/> | <img src="docs/readme-images/20_likes.gif" alt="お気に入りに登録する様子" width="250"/> |
 | ログインしたユーザー名と、投稿した`界隈あるある`を確認し遊べます | 誰かが投稿した`界隈あるある`をお気に入り登録し、再び遊びやすくなります |
 
 ___
@@ -208,11 +207,11 @@ ___
 | スリープ対策 | [Uptime Robot](https://uptimerobot.com/)|
 
 ## [画面遷移図](https://www.figma.com/design/7i6BdzFdxvh2EU5cKqbr7q/%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B%E7%A5%9E%E7%B5%8C%E8%A1%B0%E5%BC%B1%EF%BC%88%E6%9C%AC%E3%83%AA%E3%83%AA%E7%89%88%EF%BC%89?node-id=0-1&t=30LoFr3hdgxxuKdq-1)
-[![Image from Gyazo](https://i.gyazo.com/370df50dcc8384335f46adf9ec1943cb.jpg)](https://gyazo.com/370df50dcc8384335f46adf9ec1943cb)
+![画面遷移図](docs/readme-images/screen_transition.png)
 - [お問い合わせ](https://docs.google.com/forms/d/e/1FAIpQLSc7aPOWo9En9Ctwj0gOaXP418BtiicSvX2KXx5dLRnwWJRlIg/viewform)：Googleフォームに遷移します
 - Xシェアボタン：Xに遷移し、ポストができます
 - `遊んだみんなの感想をXで見る`ボタン：Xに遷移し、[#あるある神経衰弱](https://x.com/hashtag/%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B%E7%A5%9E%E7%B5%8C%E8%A1%B0%E5%BC%B1?src=hashtag_click&f=live) がついたポストを見れます
 
 ## [ER図](https://dbdiagram.io/d/あるある神経衰弱-670531e2fb079c7ebdbde9aa)
-[![Image from Gyazo](https://i.gyazo.com/8101dc0aeeb517665877ea726ebbec2c.png)](https://gyazo.com/8101dc0aeeb517665877ea726ebbec2c)
+![ER図](docs/readme-images/21_er.png)
 - あくまで投稿は`○○さんが思う△△あるある`という形で扱うため、`Posts`テーブルに`aruaru_one`~`aruaru_five`までを設けています
