@@ -7,7 +7,10 @@
     <a href="https://qiita.com/pakira-56A/items/8fde551e0e14520d6f3c"><img src="docs/readme-images/01_qiita.png" alt="Qiita記事のカバー画像" width="433"/></a>  
 
 以下に詳しく機能ごとの動画を貼ってますが
-## 🎥[こちらのリンクは`当サービスの全体の操作の流れ`を撮影したもの](https://drive.google.com/file/d/1ANewasmQ9Rs_Pi6g4G_ywwmX-Y41VhOE/preview)です
+## 🎥当サービスの全体の操作の流れ
+
+https://github.com/user-attachments/assets/1aa81f38-5e05-4093-9323-ae27463ee606
+
 - 遊んでいただいた皆様の感想はこちら → [#あるある神経衰弱](https://x.com/search?q=%23あるある神経衰弱&src=recent_search_click&f=live)  
 
 > **※ 現在、AIで界隈あるあるを生成する機能は停止しています**（OpenAIの無料利用期限が切れたため。2026年4月8日〜）。  
