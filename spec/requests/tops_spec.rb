@@ -7,6 +7,14 @@ RSpec.describe "Tops", type: :request do
       expect(response).to be_successful
     end
 
+    it '遊び方の画像はアプリ内のアセットを参照する（gyazoは使わない）' do
+      get root_path
+      %w[post play ai].each do |name|
+        expect(response.body).to match(%r{src="/assets/howto/#{name}-\h+\.gif"})
+      end
+      expect(response.body).not_to include("gyazo")
+    end
+
     it '今日以外の日付のcookieは削除される' do
       cookies[:cookie_count] = "2020-01-01"
       get root_path
