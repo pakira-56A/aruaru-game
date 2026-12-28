@@ -6,7 +6,7 @@
 #
 # 外部から読み込むものの一覧（増やしたらここも足す）
 # - Google Analytics（gtag.js）: www.googletagmanager.com / *.google-analytics.com / *.analytics.google.com
-# - 画像: i.gyazo.com（遊び方のGIF）/ img.icons8.com（アイコン）/ S3（OGP画像）。
+# - 画像: img.icons8.com（アイコン）/ S3（OGP画像）。
 #   画像は読み込み元が増えやすいので https 全体を許可している
 #
 # インラインの <script> / <style> には nonce を付ける（content_security_policy_nonce）。
