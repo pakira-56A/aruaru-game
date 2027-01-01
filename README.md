@@ -208,6 +208,8 @@ ___
 ___
 
 ## 技術スタック
+![システム構成図](docs/readme-images/architecture.png)
+
 | カテゴリ | 技術 |
 | ---- | ---- |
 | フロントエンド | Rails 8.1.4.1, TailwindCSS, DaisyUI, JavaScript, Stimulus |
